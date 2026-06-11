@@ -158,7 +158,7 @@ These are Lite (free) versions. Full versions add more platforms, A/B testing, a
 | DataForge | Single URL | Batch scraping + change tracking + reports |
 | VoiceAgent | Call logger | AI analysis + Calendar booking + Slack alerts |
 
-**Full collection:** [automatiabcn.gumroad.com](https://automatiabcn.gumroad.com)
+**Full collection:** [automatiabcn.com](https://automatiabcn.com)
 
 ---
 
@@ -216,7 +216,7 @@ Contributions are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines
 Built by **Automatia BCN** — a Barcelona-based AI automation studio.
 
 - **Website:** [automatiabcn.com](https://automatiabcn.com)
-- **Products:** [automatiabcn.gumroad.com](https://automatiabcn.gumroad.com)
+- **Products:** [automatiabcn.com](https://automatiabcn.com)
 - **Twitter/X:** [@automatiabcn](https://x.com/automatiabcn)
 
 ---

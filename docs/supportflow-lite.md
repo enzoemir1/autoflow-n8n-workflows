@@ -51,4 +51,4 @@ curl -X POST https://your-n8n-instance/webhook/supportflow-lite \
 | Widget | No | Yes — embeddable chat widget |
 | Analytics | Basic logging | Satisfaction scores + response times |
 
-Full version: [automatiabcn.gumroad.com/l/autoflow-starter](https://automatiabcn.gumroad.com/l/autoflow-starter)
+Full version: [automatiabcn.com](https://automatiabcn.com)

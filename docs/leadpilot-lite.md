@@ -55,4 +55,4 @@ curl -X POST https://your-n8n-instance/webhook/leadpilot-lite \
 | Follow-up | 1 follow-up | 3-email sequence with timing |
 | CRM Sync | No | Yes — HubSpot/Sheets |
 
-Full version: [automatiabcn.gumroad.com/l/autoflow-starter](https://automatiabcn.gumroad.com/l/autoflow-starter)
+Full version: [automatiabcn.com](https://automatiabcn.com)

@@ -34,4 +34,4 @@ About $0.002 per email. 500 emails/month costs approximately $1.
 | Daily Digest | No | Yes — morning summary email |
 | Rules | No | Yes — custom classification rules |
 
-Full version: [automatiabcn.gumroad.com/l/autoflow-starter](https://automatiabcn.gumroad.com/l/autoflow-starter)
+Full version: [automatiabcn.com](https://automatiabcn.com)

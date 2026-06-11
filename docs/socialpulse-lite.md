@@ -34,4 +34,4 @@ About $0.03 per daily scan. Running daily costs approximately $0.90/month.
 | Alerts | No | Yes — Slack/email for viral topics |
 | History | No | Yes — trend tracking over time |
 
-Full version: [automatiabcn.gumroad.com/l/autoflow-starter](https://automatiabcn.gumroad.com/l/autoflow-starter)
+Full version: [automatiabcn.com](https://automatiabcn.com)

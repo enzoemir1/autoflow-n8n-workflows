@@ -63,4 +63,4 @@ About $0.01 per run (GPT-4o-mini). 100 posts/month costs approximately $1.
 | Analytics | No | Yes — tracks engagement per platform |
 | Brand Voice | Basic | Advanced — learns from examples |
 
-Full version: [automatiabcn.gumroad.com/l/flowscribe](https://automatiabcn.gumroad.com/l/flowscribe)
+Full version: [automatiabcn.com](https://automatiabcn.com)

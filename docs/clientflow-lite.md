@@ -38,4 +38,4 @@ About $0.003 per client (AI email generation). The Gmail send is free.
 | Follow-up | No | Yes — 7-day automated follow-up sequence |
 | CRM | Google Sheets | Google Sheets + HubSpot sync |
 
-Full version: [automatiabcn.gumroad.com/l/autoflow-starter](https://automatiabcn.gumroad.com/l/autoflow-starter)
+Full version: [automatiabcn.com](https://automatiabcn.com)

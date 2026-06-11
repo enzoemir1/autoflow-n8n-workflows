@@ -41,4 +41,4 @@ About $0.003 per page. Scraping 100 pages costs approximately $0.30.
 | Change Tracking | No | Yes — alerts when data changes |
 | Reports | No | Yes — weekly summary reports |
 
-Full version: [automatiabcn.gumroad.com/l/autoflow-starter](https://automatiabcn.gumroad.com/l/autoflow-starter)
+Full version: [automatiabcn.com](https://automatiabcn.com)

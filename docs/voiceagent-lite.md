@@ -35,4 +35,4 @@ Free — no AI API calls needed. Just logging.
 | Alerts | No | Yes — Slack notification per call |
 | Reports | No | Yes — weekly call analytics |
 
-Full version: [automatiabcn.gumroad.com/l/autoflow-starter](https://automatiabcn.gumroad.com/l/autoflow-starter)
+Full version: [automatiabcn.com](https://automatiabcn.com)
